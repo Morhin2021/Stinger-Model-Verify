@@ -1,0 +1,23 @@
+{
+    "schema":  "stinger.collection.v1",
+    "version":  1,
+    "collection_id":  "smv53-strata-diagnostic-01",
+    "budget_usd":  "0",
+    "sources":  [
+                    {
+                        "id":  "local-strata",
+                        "type":  "local_model",
+                        "batches":  1,
+                        "profile_file":  "../local-strata.json",
+                        "local_inference":  "lmstudio-reasoning-v1",
+                        "provenance":  {
+                                           "category":  "user",
+                                           "revision":  "local-strata-config-1185dd1b",
+                                           "source":  "local-strata.json",
+                                           "license":  "local-user-file",
+                                           "attestation":  "Local Strata compatibility diagnostic. SHA256 of profile, not model weights. Not a formal reference.",
+                                           "config_sha256":  "1185dd1b4886ac8314b653bcf67a37c38ea5a6c46193fcfa0cdb1f451e0061d0"
+                                       }
+                    }
+                ]
+}

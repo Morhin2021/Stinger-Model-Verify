@@ -1,0 +1,18 @@
+ref/
+__pycache__/
+reports/
+*.local.json
+.env*
+*.lock
+validation/legacy/
+
+# Private API profiles
+/beatapi-free.json
+/local-qwen.json
+/local-strata.json
+/relay-fast.json
+*.key
+*.pem
+
+# Release archives
+/Stinger-Model-Verify-*.zip

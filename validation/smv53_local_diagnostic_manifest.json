@@ -1,0 +1,23 @@
+{
+  "schema": "stinger.collection.v1",
+  "version": 1,
+  "collection_id": "smv53-local-diagnostic-01",
+  "budget_usd": "0",
+  "sources": [
+    {
+      "id": "local-qwen",
+      "type": "local_model",
+      "batches": 1,
+      "profile_file": "../local-qwen.json",
+      "local_inference": "lmstudio-reasoning-v1",
+      "provenance": {
+        "category": "user",
+        "revision": "local-qwen-config-4560aee5",
+        "source": "local-qwen.json",
+        "license": "local-user-file",
+        "attestation": "Локальная диагностика совместимости одного батча. SHA-256 исходной конфигурации, не весов; не формальный эталон.",
+        "config_sha256": "4560aee558742276d2890a7af5de8c451e38bec9f8c3e71d196467c66904b624"
+      }
+    }
+  ]
+}

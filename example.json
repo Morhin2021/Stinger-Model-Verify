@@ -1,0 +1,13 @@
+{
+  "provider": "BeatAPI",
+  "base": "https://replace.invalid/v1",
+  "model": "replace-model",
+  "apis": ["chat"],
+  "input_usd_m": null,
+  "output_usd_m": null,
+  "budget_usd": "0.05",
+  "timeout": 45,
+  "rpm": 12,
+  "repeats": 5,
+  "context_words": [1024, 4096]
+}

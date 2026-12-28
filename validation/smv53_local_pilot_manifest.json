@@ -1,0 +1,27 @@
+{
+  "schema": "stinger.collection.v1",
+  "version": 1,
+  "collection_id": "smv53-local-pilot-02",
+  "budget_usd": "0",
+  "split_weights": {
+    "reference": 0.25,
+    "calibration": 0.25,
+    "holdout": 0.5
+  },
+  "sources": [
+    {
+      "id": "local-qwen",
+      "type": "local_model",
+      "batches": 10,
+      "profile_file": "../local-qwen.json",
+      "provenance": {
+        "category": "user",
+        "revision": "local-qwen-config-4560aee5",
+        "source": "local-qwen.json",
+        "license": "local-user-file",
+        "attestation": "Локальный пилот инфраструктуры: оператор подтверждает локальный endpoint; artifact_sha256 — SHA-256 файла local-qwen.json (конфигурация, не веса модели), только для проверки пайплайна и unknown/open-set; для формального эталона весов оператор должен указать SHA-256 артефакта весов.",
+        "config_sha256": "4560aee558742276d2890a7af5de8c451e38bec9f8c3e71d196467c66904b624"
+      }
+    }
+  ]
+}
